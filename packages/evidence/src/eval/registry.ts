@@ -1,3 +1,4 @@
+import { comGithubEngine } from './com-github.js';
 import type { RecordEngine, RecordKey } from './types.js';
 
 const REGISTRY = new Map<RecordKey, RecordEngine>();
@@ -24,3 +25,5 @@ export function hasEngine(key: RecordKey): boolean {
 export function clearRegistry(): void {
   REGISTRY.clear();
 }
+
+register(comGithubEngine);
